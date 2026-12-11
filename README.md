@@ -6,7 +6,7 @@ I enjoy deep-diving into performance bottlenecks, and I give LLM features the sa
 
 ---
 
-### 🤖 What I Focus On
+### 🤖 What I'm Focusing On these days...
 
 * **Agentic Development:** Designing tool-using agents and multi-step reasoning flows with function calling, structured outputs, guardrails, and human-in-the-loop checkpoints. I also use AI coding agents in my daily workflow, with spec-first prompts, small reviewable diffs, and tests as the safety net.
 * **AI Workflow Automation:** Turning repetitive engineering and business processes into reliable LLM pipelines, with retries, fallbacks, background jobs, and clear handoffs between deterministic code and model calls.
